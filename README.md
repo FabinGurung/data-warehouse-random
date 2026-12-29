@@ -1,6 +1,6 @@
 # JP Sandbox — experiment library
 
-This public repository owns six independent, active web experiments. Google Drive remains the authoritative home of source documents, private evidence and non-runtime archives. Never publish customer submissions, business workbooks or credentials here.
+This public repository owns six independent, active web experiments and a Drive-authored Memory Palace. Google Drive remains the authoritative home of source documents, private evidence and non-runtime archives. Never publish customer submissions, business workbooks or credentials here.
 
 - [Experiment launcher](https://fabingurung.github.io/data-warehouse-random/) — `index.html`
 - [Paila Pilates](https://fabingurung.github.io/data-warehouse-random/pilates.html) — studio prototype and browser-only booking demo
@@ -10,8 +10,12 @@ This public repository owns six independent, active web experiments. Google Driv
 - [JP Document Tree](https://fabingurung.github.io/data-warehouse-random/jp-drive-explorer/) — repository/source hierarchy
 - [Web Design Skills](https://fabingurung.github.io/data-warehouse-random/web-design-skills/) — reusable skills and demos
 
+- [Memory Palace](https://fabingurung.github.io/data-warehouse-random/memory-wall/) — approved projection of the native Drive document; edit the original and regenerate using `tools/render-memory-palace.py`.
+- [Archived trials](https://fabingurung.github.io/data-warehouse-random/jp-trials/) — previous demonstration routes.
+
 ## Source and publication boundaries
 
+- The owner-facing **00 START HERE — Sandbox File Cabinet — LIVE V000001** native document is the linked private source directory. The numbered folders retain the existing provider IDs; the root launcher groups pages by business/site planning, knowledge/system exploration, and design laboratory.
 - [Designated Drive folder](https://drive.google.com/drive/folders/1q0VpM43s4lZsbjZNLqYVNVMrqL5YPsHC): native Docs/Sheets, project-specific reference records and legacy archives.
 - [New Laxmi source folder](https://drive.google.com/drive/folders/1haMaeJ04qaKT11W_jIn3LvNMvMDlwtUk): editable sample catalogue and operating guide. The guide registers restricted client submissions; never place submission links or private content in Git. Updates are manual and publication-approved only.
 - [Web Design Skills](web-design-skills/README.md): pinned upstream source, licenses and machine registry.

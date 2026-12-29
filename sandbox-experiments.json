@@ -49,8 +49,50 @@
       "description": "Reusable 3D interaction examples, implementation instructions and design patterns.",
       "href": "web-design-skills/",
       "theme": "skills"
+    },
+    {
+      "id": "memory",
+      "kind": "Knowledge library",
+      "title": "Memory Palace",
+      "description": "Saved references, design concepts, character creation tools and game development resources.",
+      "href": "memory-wall/",
+      "theme": "memory"
     }
   ],
   "archive": "jp-trials/",
-  "notes": "Private client submissions are not linked or stored in public repository. Retired experiments remain archived."
+  "notes": "Private client submissions are not linked or stored in public repository. Retired experiments remain archived.",
+  "groups": [
+    {
+      "id": "business",
+      "title": "Business & site planning",
+      "ids": [
+        "pilates",
+        "laxmi",
+        "gis"
+      ]
+    },
+    {
+      "id": "knowledge",
+      "title": "Knowledge & system exploration",
+      "ids": [
+        "atlas",
+        "tree",
+        "memory"
+      ]
+    },
+    {
+      "id": "design",
+      "title": "Design laboratory",
+      "ids": [
+        "skills"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "title": "Paila pricing and offers",
+      "href": "paila-pricing.html",
+      "parent": "pilates"
+    }
+  ]
 }
